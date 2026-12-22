@@ -52,10 +52,12 @@
   "prHourlyLimit": 5,
   // The limit that actually binds here: how many PRs stay open at once.
   "prConcurrentLimit": 10,
-  "dependencyDashboard": true,
-  // Renovate locates the dashboard issue by title. Changing this orphans the
-  // existing issue and opens a new one in every inheriting repo.
-  "dependencyDashboardTitle": "[Bot] Dependency Dashboard",
+  "dependencyDashboard": {
+    "enabled": true,
+    // Renovate locates the dashboard issue by title. Changing this orphans the
+    // existing issue and opens a new one in every inheriting repo.
+    "title": "[Bot] Dependency Dashboard"
+  },
   // Supply-chain cooldown: skip releases younger than this so a compromised or
   // immediately-yanked version is caught upstream before it reaches a PR.
   "minimumReleaseAge": "3 days",
