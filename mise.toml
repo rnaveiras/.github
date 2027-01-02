@@ -6,7 +6,7 @@ npm.package_manager = "bun"
 [tools]
 # Required by npm.package_manager above; mise does not provision it implicitly.
 bun = "1.5.0"
-"npm:renovate" = "45.56.4"
+"npm:renovate" = "45.60.0"
 
 [tasks.validate]
 description = "Validate the shared Renovate config"
