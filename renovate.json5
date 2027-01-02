@@ -69,5 +69,14 @@
     "labels": ["kind/deps", "kind/security"],
     "minimumReleaseAge": "0 days",
     "schedule": ["at any time"]
-  }
+  },
+  "packageRules": [
+    {
+      // v4.0.1 is a 2017 tag from an older project whose history was merged
+      // into the watchexec repo. It has no release files, so it can't be
+      // installed. Only this version is blocked, so a real v4 still arrives.
+      "matchDepNames": ["watchexec"],
+      "allowedVersions": "!/^v?4\\.0\\.1$/"
+    }
+  ]
 }
